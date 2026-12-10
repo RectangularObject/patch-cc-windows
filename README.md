@@ -1,5 +1,8 @@
 # patch-cc
 
+> [!WARNING]
+> **This fork is no longer maintained and has been archived.**
+
 [![CI](https://github.com/anfreire/patch-cc/actions/workflows/ci.yml/badge.svg)](https://github.com/anfreire/patch-cc/actions/workflows/ci.yml)
 [![PyPI](https://img.shields.io/pypi/v/patch-cc)](https://pypi.org/project/patch-cc/)
 
